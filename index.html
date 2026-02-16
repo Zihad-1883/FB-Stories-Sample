@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FB Story</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+
+        body{
+            display: flex;
+            justify-content: center;
+            margin-top: 180px;
+        }
+        #container{
+            border: 2px solid;
+            width: 500px;
+            height: 530px;
+        }
+
+        #container #img-container{
+            /* border: 4px solid; */
+            display: flex;
+            justify-content: space-around;
+            
+        }
+
+         #container #img-container .story-box{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 10px;
+         }
+
+        #container #img-container .story-box div{
+            border: 5px solid rgb(218, 52, 52);
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto;
+        }
+
+        #container #img-container div img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            opacity: 0.4;
+        }
+
+        #post{
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-left: 30px;
+        }
+
+        #post img{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        .texts{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .texts p{
+            margin-top: -20px;
+        }
+
+        #post-content{
+            margin-left: 30px;
+            margin-top: -20px;
+        }
+        
+        #like-comment{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        #like{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        #comment{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        #comment-box{
+        width: 80%;
+        height: 50px;
+        border: 2px solid #ccc;
+        border-radius: 5px;
+        background-color: #f8f8f8;
+        margin-left: 20px;
+        display: none;
+        }
+
+        #submit {
+        font-size: 16px;
+        color: black;
+        background-color: lightgreen;
+        padding: 4px;
+        border-radius: 5px;
+        margin-left: 20px;
+        margin-top: 10px;
+        cursor: pointer;
+        display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="img-container">
+            <div class="story-box">
+                 <div><img id="fahim" src="./photos/what-is-meant-by-backend-developer.jpg" alt=""></div>
+                 <h2>Fahim</h2>
+            </div>
+            <div class="story-box">
+                 <div><img id="fuhad" src="./photos/images (1).jfif" alt=""></div>
+                 <h2>Fuhad</h2>
+            </div>
+            <div class="story-box">
+                <div><img id="mahdi" src="./photos/images.jfif" alt=""></div>
+                <h2>Mahdi</h2>
+            </div>
+        </div>
+
+        <div id="post">
+            <div class="pfp"><img src="./photos/images.png" alt=""></div>
+            <div class="texts">
+                <h2>Zihad</h2>
+                <p>1 Days Ago</p>
+            </div>
+        </div>
+
+        <div id="post-content">
+            <h2>Click on the stories above to see what your friends shared.</h2>
+        </div>
+
+        <div id="like-comment">
+            <div id="like">
+                <i id="like-icon" style="transition: all ease 0.4s;" class="fa-regular fa-heart"></i>
+                <h3>Like</h3>
+            </div>
+            <div id="comment">
+                <i class="fa-regular fa-comment"></i>
+                <h3>Comment</h3>
+            </div>
+        </div>
+
+        <div>
+            <textarea name="" id="comment-box" cols="40" rows="7"></textarea>
+        </div>
+
+        <button id="submit">Submit</button>
+      
+    </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
